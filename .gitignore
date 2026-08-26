@@ -1,0 +1,68 @@
+# ------------------------------
+# Ultimate Gitignore
+# ------------------------------
+
+# OS
+.DS_Store
+.DS_Store?
+Desktop.ini
+
+# Editor and IDEs
+.idea/
+.settings/
+.vscode/
+
+# Local Envs
+.env
+.env.*
+*.local
+*.key
+secrets/
+
+# Logs
+*.log
+*.log.*
+logs/
+log/
+
+# Temporary
+.cache/
+.temp/
+.tmp/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Dependencies
+node_modules/
+.npm/
+vendor/
+
+# Build
+dist/
+build/
+out/
+target/
+bin/
+obj/
+release/
+debug/
+
+# Language-specific
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Archives
+*.7z
+*.gz
+*.iso
+*.rar
+*.tar
+*.zip
